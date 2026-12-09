@@ -1,0 +1,19 @@
+{
+  "name": "RiffClick",
+  "description": "Open the selected Spotify track in Spotriff from the right-click menu. English and Spanish; no API key or background helper.",
+  "main": "riffclick.js",
+  "preview": "assets/marketplace-preview.png",
+  "readme": "README.md",
+  "authors": [
+    {
+      "name": "D4vRAM369",
+      "url": "https://github.com/D4vRAM369"
+    }
+  ],
+  "tags": [
+    "utility",
+    "context-menu",
+    "bilingual",
+    "spotriff"
+  ]
+}
